@@ -4,3 +4,4 @@
 - 1-last_digit.py: prints the last digit of a random number and compares it with 5 and 0.
 - 2-print_alphabet.py: prints the ASCII alphabet in lowercase, not followed by a new line.
 - 3-print_alphabt.py: prints the lowercase alphabet except q and e, not followed by a new line.
+- 4-print_hexa.py: prints all numbers from 0 to 98 in decimal and hexadecimal.
