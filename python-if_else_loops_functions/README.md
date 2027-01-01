@@ -9,3 +9,4 @@
 - 6-print_comb3.py: prints all combinations of two different digits in ascending order.
 - 7-islower.py: function that checks for a lowercase character.
 - 8-uppercase.py: function that prints a string in uppercase followed by a new line.
+- 9-print_last_digit.py: function that prints the last digit of a number and returns it.
