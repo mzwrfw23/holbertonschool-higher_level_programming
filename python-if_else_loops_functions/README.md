@@ -8,3 +8,4 @@
 - 5-print_comb2.py: prints numbers from 00 to 99, separated by a comma and a space.
 - 6-print_comb3.py: prints all combinations of two different digits in ascending order.
 - 7-islower.py: function that checks for a lowercase character.
+- 8-uppercase.py: function that prints a string in uppercase followed by a new line.
