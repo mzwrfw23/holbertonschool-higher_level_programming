@@ -6,3 +6,4 @@
 - 3-print_alphabt.py: prints the lowercase alphabet except q and e, not followed by a new line.
 - 4-print_hexa.py: prints all numbers from 0 to 98 in decimal and hexadecimal.
 - 5-print_comb2.py: prints numbers from 00 to 99, separated by a comma and a space.
+- 6-print_comb3.py: prints all combinations of two different digits in ascending order.
